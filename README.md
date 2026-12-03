@@ -1,38 +1,33 @@
-👋 Hi, I'm Payal Maina
+# 👋 Hi, I'm Payal Maina
 
-Computer Science undergraduate passionate about Backend Development,
-Machine Learning, and Problem Solving.
+B.Tech Data Science student building Python backend and AI/ML systems.
 
-🎓 B.Tech CSE — Data Science
-💻 Java | Python | SQL
-⚙️ FastAPI | PostgreSQL | REST APIs
-🤖 Machine Learning | Scikit-learn
-🧩 DSA | 100+ LeetCode problems
-🌱 Open Source Contributor
+- 🎓 B.Tech CSE (Data Science), Oriental Institute of Science & Technology, Bhopal
+- ⚙️ Backend: FastAPI, PostgreSQL, SQLAlchemy, Redis, Celery, Docker
+- 🤖 AI/ML: LangGraph, RAG, ChromaDB, Scikit-learn, Pandas
+- 🧩 DSA: 324+ LeetCode problems, contest rating 1667
+- 🌱 GSSoC 2026 contributor
 
-Currently building production-style backend and ML projects
-while strengthening DSA fundamentals.
+Currently building production-style backend and RAG projects while strengthening DSA.
 
-## Featured Projects
+## 🚀 Featured Projects
 
-🔗 LinkFlow — URL Shortener
-🏦 CreditWise — ML Loan Approval System
-📊 Salesforce CRM Sales Funnel Analysis
-🛒 SmartCart — Customer Segmentation
+- 🔬 **Syntrix**: AI research agent that does web research and generates source-cited reports, with RAG over PDFs (LangGraph, FastAPI, ChromaDB, Redis, Celery, Docker)
+- 🔗 **LinkFlow**: URL shortening platform with JWT/Google auth and click analytics (FastAPI, React, PostgreSQL, Alembic)
+- 🏦 **CreditWise**: loan approval ML app, Logistic Regression at 86% accuracy (Scikit-learn, Streamlit)
 
-## Open Source
+## 🌱 Open Source
 
-Contributed to:
-- AegisAI
-- EpiWatch
-- Other GSSoC projects
+Contributed to AegisAI, EpiWatch, and other GSSoC 2026 projects.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-Java • Python • SQL • FastAPI • PostgreSQL
-SQLAlchemy • React • Scikit-learn • Pandas
-Git • GitHub • Docker • Power BI
+**Languages:** Python, Java, SQL
+**Backend:** FastAPI, REST APIs, SQLAlchemy, Alembic, JWT, OAuth, Celery, Redis
+**AI/ML:** LangGraph, LangChain, RAG, ChromaDB, Scikit-learn, Pandas, NumPy
+**Databases:** PostgreSQL, SQLite, MongoDB
+**Tools:** Git, GitHub, Docker, GitHub Actions, Pytest, Postman
 
-## Let's Connect
+## 📫 Let's Connect
 
-[LinkedIn ](www.linkedin.com/in/payal-maina)| [GitHub](https://github.com/Payal-20-06)
+[LinkedIn](https://www.linkedin.com/in/payal-maina/) | [GitHub](https://github.com/Payal-20-06) | [LeetCode](https://leetcode.com/u/Payal-20-06)
