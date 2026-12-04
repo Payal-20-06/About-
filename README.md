@@ -20,7 +20,8 @@ Currently building production-style backend and RAG projects while strengthening
 
 Contributed to AegisAI, EpiWatch, and other GSSoC 2026 projects.
 
-**🛠 Skills**
+## 🛠 Skills
+
 **Languages:** Python, Java, SQL, JavaScript
 **AI/ML:** Machine Learning, Scikit-learn, NLP, RAG, Vectorless RAG, Multi-Agent Systems, Agentic AI
 **Frameworks: **FastAPI, Streamlit, LangGraph, React
