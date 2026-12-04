@@ -23,11 +23,11 @@ Contributed to AegisAI, EpiWatch, and other GSSoC 2026 projects.
 ## 🛠 Skills
 
 **Languages:** Python, Java, SQL, JavaScript
-**AI/ML:** Machine Learning, Scikit-learn, NLP, RAG, Vectorless RAG, Multi-Agent Systems, Agentic AI
-**Frameworks: **FastAPI, Streamlit, LangGraph, React
+**AI/ML:**  Machine Learning, Scikit-learn, NLP, RAG, Vectorless RAG, Multi-Agent Systems, Agentic AI
+**Frameworks:** FastAPI, Streamlit, LangGraph, React
 **Databases:** PostgreSQL, ChromaDB, Redis
-**Tools:**Docker, Git, GitHub, Celery, Alembic
-**Other:** REST APIs, JWT Authentication, Prompt Engineering
+**Tools:**  Docker, Git, GitHub, Celery, Alembic
+**Other:**  REST APIs, JWT Authentication, Prompt Engineering
 
 ## 📫 Let's Connect
 
