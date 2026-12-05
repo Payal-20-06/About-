@@ -4,10 +4,9 @@
   <img src="assets/anime-banner.png" width="100%" alt="Payal's GitHub profile banner" />
 </a>
 
-# PAYAL MAINA
-### Software Developer · Machine Learning Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=67E8F9&center=true&vCenter=true&repeat=true&width=760&lines=PAYAL+MAINA+%E2%80%A2+SOFTWARE+DEVELOPER;PYTHON+%7C+JAVA+%7C+REACT+%7C+MACHINE+LEARNING;BUILDING+USEFUL+SOFTWARE+FOR+REAL-WORLD+PROBLEMS" alt="Animated introduction" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=700&color=67E8F9&center=true&vCenter=true&width=760&lines=Building+software+for+real-world+problems;Exploring+Machine+Learning+and+AI;Java+%7C+Python+%7C+React;Learning%2C+building%2C+and+shipping" alt="Animated introduction" />
+### Software Developer · Machine Learning Enthusiast
 
 📍 India &nbsp;·&nbsp; Open to software engineering and AI/ML internship opportunities
 
@@ -57,10 +56,6 @@ I’m building a strong foundation across **Java and DSA**, **Python and machine
 
 ## Featured Projects
 
-<div align="center">
-  <img src="assets/coding-illustration.png" width="72%" alt="Illustration representing curiosity, learning, and building software" />
-</div>
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -68,14 +63,12 @@ I’m building a strong foundation across **Java and DSA**, **Python and machine
       <p>AI-powered research assistant for web research, document analysis, and evidence-based answers.</p>
       <p><strong>Stack:</strong> Python · FastAPI · RAG · Redis</p>
       <a href="https://syntrix-smoky.vercel.app">Live app →</a>
-      <!-- Add screenshot at assets/projects/syntrix.png and embed it here. -->
     </td>
     <td width="50%" valign="top">
       <h3>🔗 <a href="https://github.com/Payal-20-06/LinkFlow-">LinkFlow</a></h3>
       <p>URL-shortening platform with authentication and click analytics.</p>
       <p><strong>Stack:</strong> FastAPI · React · PostgreSQL</p>
       <a href="https://linkflow-app-one.vercel.app">Live app →</a>
-      <!-- Add screenshot at assets/projects/linkflow.png and embed it here. -->
     </td>
   </tr>
   <tr>
@@ -83,7 +76,6 @@ I’m building a strong foundation across **Java and DSA**, **Python and machine
       <h3>🏦 <a href="https://github.com/Payal-20-06/CreditWise-Loan-Approval-System">CreditWise Loan Approval</a></h3>
       <p>Machine-learning application that predicts loan approval from applicant information.</p>
       <p><strong>Stack:</strong> Python · Scikit-learn · Streamlit</p>
-      <!-- Add screenshot at assets/projects/creditwise.png and embed it here. -->
     </td>
     <td width="50%" valign="top">
       <h3>🍳 <a href="https://github.com/Payal-20-06/RecipeAgent">RecipeAgent</a></h3>
@@ -94,8 +86,6 @@ I’m building a strong foundation across **Java and DSA**, **Python and machine
 </table>
 
 **More work:** [Browse all repositories →](https://github.com/Payal-20-06?tab=repositories) for Java DSA, React, and machine-learning projects.
-
-> **Screenshot tip:** Add real project screenshots to `assets/projects/` (for example, `assets/projects/creditwise.png`) and place them inside the relevant project card. Use compressed images with no credentials, private data, or API keys visible. Replace the AI Disaster Response project placeholder with its repository link and screenshot once available.
 
 ## GitHub Activity
 
@@ -118,13 +108,6 @@ I’m building a strong foundation across **Java and DSA**, **Python and machine
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Payal-20-06&bg_color=0B1020&color=D1D5DB&line=67E8F9&point=A78BFA&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 </a>
 
-</div>
-
-### Contribution Snake
-
-<!-- A GitHub Actions workflow must generate this SVG and publish it to the output branch. -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Payal-20-06/Payal-20-06/output/github-contribution-grid-snake-dark.svg" alt="Animated snake traversing the GitHub contribution graph" />
 </div>
 
 ## Certifications & Achievements
@@ -155,10 +138,6 @@ Strong engineering combines solid fundamentals with experimentation, feedback, a
 <a href="https://github.com/Payal-20-06"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub profile" /></a>
 
 <br /><br />
-
-![Visitor counter](https://profile-counter.glitch.me/Payal-20-06/count.svg)
-
-<br />
 
 **Thanks for visiting — explore a project or reach out about an internship or collaboration.**
 
