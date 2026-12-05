@@ -1,14 +1,18 @@
+# Payal Maina
+
 <div align="center">
 
 <a href="https://github.com/Payal-20-06">
   <img src="assets/anime-banner.png" width="100%" alt="Payal's GitHub profile banner" />
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=67E8F9&center=true&vCenter=true&repeat=true&width=760&lines=PAYAL+MAINA+%E2%80%A2+SOFTWARE+DEVELOPER;PYTHON+%7C+JAVA+%7C+REACT+%7C+MACHINE+LEARNING;BUILDING+USEFUL+SOFTWARE+FOR+REAL-WORLD+PROBLEMS" alt="Animated introduction" />
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=67E8F9&center=true&vCenter=true&repeat=true&width=760&lines=PAYAL+MAINA+%E2%80%A2+SOFTWARE+DEVELOPER;PYTHON+%7C+FASTAPI+%7C+AI%2FML+%7C+REACT;BUILDING+USEFUL+SOFTWARE+FOR+REAL-WORLD+PROBLEMS" alt="Animated introduction" />
 
 ### Software Developer · Machine Learning Enthusiast
 
-📍 India &nbsp;·&nbsp; Open to software engineering and AI/ML internship opportunities
+India · Open to software engineering and AI/ML internship opportunities
 
 [![Profile views](https://komarev.com/ghpvc/?username=Payal-20-06&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS)](https://github.com/Payal-20-06)
 [![GitHub followers](https://img.shields.io/github/followers/Payal-20-06?style=for-the-badge&logo=github&logoColor=white&label=FOLLOW&color=2563EB)](https://github.com/Payal-20-06?tab=followers)
@@ -20,29 +24,32 @@
 
 </div>
 
----
-
 ## About
 
-I’m **Payal Maina**, a B.Tech CSE (Data Science) student at **Oriental Institute of Science & Technology, Bhopal**, based in India. I enjoy creating practical software, exploring machine learning, and learning how thoughtful engineering can make useful tools more accessible.
+<img src="assets/coding-illustration.png" width="280" align="right" alt="Payal coding illustration" />
+
+I’m **Payal Maina**, a B.Tech CSE (Data Science) student at **Oriental Institute of Science & Technology, Bhopal**. I enjoy turning practical problems into useful software, with a current focus on Python backend development, FastAPI, AI-enabled applications, and machine learning.
 
 - 🎓 **Education:** B.Tech CSE (Data Science)
-- 💻 **Focus:** Software development, machine learning, AI applications, and web development
+- 🐍 **Backend focus:** Python, FastAPI, APIs, PostgreSQL, Redis, and service design
+- 🤖 **AI/ML focus:** Applied machine learning, RAG, LangChain, LangGraph, and data-driven applications
 - 🧩 **Problem solving:** 324+ LeetCode problems · contest rating 1667
-- 🌱 **Open source:** GSSoC 2026 contributor; contributions include AegisAI and EpiWatch
-- 🎯 **Looking for:** Software engineering and AI/ML internship opportunities
+- 🌱 **Open source:** GirlScript Summer of Code 2026 contributor, including work on AegisAI and EpiWatch
+- 🎯 **Seeking:** Software engineering and AI/ML internship opportunities
+
+I learn by taking ideas from problem definition to working prototypes, then improving them through feedback, testing, and iteration.
 
 ## Developer Journey
 
-I’m building a strong foundation across **Java and DSA**, **Python and machine learning**, and **React-based web development**. I learn by taking ideas from problem definition to working prototypes, then improving them through feedback and iteration.
+My foundation is built across **Java and DSA**, **Python and machine learning**, and **React-based web development**. I’m especially interested in backend systems that connect reliable APIs with intelligent, accessible user experiences.
 
-**Current focus:** Applied ML · AI-enabled applications · Responsive frontend development · Clean, maintainable software · Open-source collaboration
+**Current focus:** Applied ML · AI-enabled products · FastAPI services · Responsive frontend development · Clean, maintainable software · Open-source collaboration
 
 ## Technology Toolkit
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,react,js,html,css,git,github,postgres&perline=9" alt="Java, Python, React, JavaScript, HTML, CSS, Git, GitHub, and PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,java,react,js,html,css,postgres,redis,git,github,docker&perline=6" alt="Python, FastAPI, Java, React, JavaScript, HTML, CSS, PostgreSQL, Redis, Git, GitHub, and Docker" />
 
 <br /><br />
 
@@ -52,7 +59,7 @@ I’m building a strong foundation across **Java and DSA**, **Python and machine
 
 </div>
 
-**Also exploring:** Scikit-learn · Pandas · FastAPI · LangGraph · RAG · Docker
+**Also working with:** Scikit-learn · Pandas · LangChain · LangGraph · RAG · ChromaDB · Celery
 
 ## Featured Projects
 
@@ -61,19 +68,19 @@ I’m building a strong foundation across **Java and DSA**, **Python and machine
     <td width="50%" valign="top">
       <h3>🔬 <a href="https://github.com/Payal-20-06/Syntrix">Syntrix</a></h3>
       <p>AI-powered research assistant for web research, document analysis, and evidence-based answers.</p>
-      <p><strong>Stack:</strong> Python · FastAPI · RAG · Redis</p>
-      <a href="https://syntrix-smoky.vercel.app">Live app →</a>
+      <p><strong>Stack:</strong> Python · FastAPI · LangGraph · RAG · ChromaDB · Redis · Celery · Docker</p>
+      <a href="https://syntrix-smoky.vercel.app">View live app →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🔗 <a href="https://github.com/Payal-20-06/LinkFlow-">LinkFlow</a></h3>
-      <p>URL-shortening platform with authentication and click analytics.</p>
+      <p>URL-shortening platform with authentication, link management, and click analytics.</p>
       <p><strong>Stack:</strong> FastAPI · React · PostgreSQL</p>
-      <a href="https://linkflow-app-one.vercel.app">Live app →</a>
+      <a href="https://linkflow-app-one.vercel.app">View live app →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏦 <a href="https://github.com/Payal-20-06/CreditWise-Loan-Approval-System">CreditWise Loan Approval</a></h3>
+      <h3>🏦 <a href="https://github.com/Payal-20-06/CreditWise-Loan-Approval-System">CreditWise Loan Approval System</a></h3>
       <p>Machine-learning application that predicts loan approval from applicant information.</p>
       <p><strong>Stack:</strong> Python · Scikit-learn · Streamlit</p>
     </td>
@@ -102,7 +109,7 @@ I’m building a strong foundation across **Java and DSA**, **Python and machine
 
 <img src="https://streak-stats.demolab.com?user=Payal-20-06&theme=tokyonight&hide_border=true&background=0B1020&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9" alt="GitHub contribution streak statistics" />
 
-### Contribution Graph
+<br /><br />
 
 <a href="https://github.com/Payal-20-06">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Payal-20-06&bg_color=0B1020&color=D1D5DB&line=67E8F9&point=A78BFA&area=true&hide_border=true" alt="GitHub contribution activity graph" />
@@ -110,24 +117,16 @@ I’m building a strong foundation across **Java and DSA**, **Python and machine
 
 </div>
 
-## Certifications & Achievements
+## Achievements
 
 - 🌱 **GirlScript Summer of Code 2026 contributor** — contributions include AegisAI and EpiWatch.
 - 🧩 **LeetCode:** 324+ problems solved · contest rating 1667.
-- 📜 **Certifications:** Add verified certification names and credential links here as you earn them.
 
 ## Developer Philosophy
 
 > **Build with curiosity. Keep the code understandable. Make the result useful.**
 
 Strong engineering combines solid fundamentals with experimentation, feedback, and iteration. Every project is a chance to understand a problem more deeply and build something that helps someone.
-
-## Fun Facts
-
-- 🧠 I enjoy making steady progress through DSA practice.
-- 🤖 I’m curious about making AI genuinely useful inside everyday applications.
-- 🛠️ I like taking an idea from a rough sketch to a working project.
-- 🌱 My favorite workflow: learn something new, then build with it.
 
 ## Let's Connect
 
