@@ -16,11 +16,12 @@ India · Open to software engineering and AI/ML internship opportunities
 
 [![Profile views](https://komarev.com/ghpvc/?username=Payal-20-06&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS)](https://github.com/Payal-20-06)
 [![GitHub followers](https://img.shields.io/github/followers/Payal-20-06?style=for-the-badge&logo=github&logoColor=white&label=FOLLOW&color=2563EB)](https://github.com/Payal-20-06?tab=followers)
-[![LeetCode](https://img.shields.io/badge/LeetCode-324%2B%20solved-F59E0B?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Payal-20-06)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-F59E0B?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Payal-20-06)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-xi-one-26.vercel.app)
 
 > *Curiosity starts the build. Good engineering makes it useful.*
 
-[About](#about) · [Projects](#featured-projects) · [Stack](#technology-toolkit) · [Activity](#github-activity) · [Connect](#lets-connect)
+[About](#about) · [Projects](#featured-projects) · [Stack](#technology-toolkit) · [Activity](#github-activity) · [Portfolio](https://portfolio-xi-one-26.vercel.app) · [Connect](#lets-connect)
 
 </div>
 
@@ -33,7 +34,7 @@ I’m **Payal Maina**, a B.Tech CSE (Data Science) student at **Oriental Institu
 - 🎓 **Education:** B.Tech CSE (Data Science)
 - 🐍 **Backend focus:** Python, FastAPI, APIs, PostgreSQL, Redis, and service design
 - 🤖 **AI/ML focus:** Applied machine learning, RAG, LangChain, LangGraph, and data-driven applications
-- 🧩 **Problem solving:** 324+ LeetCode problems · contest rating 1667
+- 🧩 **Problem solving:** LeetCode · contest rating 1667
 - 🌱 **Open source:** GirlScript Summer of Code 2026 contributor, including work on AegisAI and EpiWatch
 - 🎯 **Seeking:** Software engineering and AI/ML internship opportunities
 
@@ -120,7 +121,7 @@ My foundation is built across **Java and DSA**, **Python and machine learning**,
 ## Achievements
 
 - 🌱 **GirlScript Summer of Code 2026 contributor** — contributions include AegisAI and EpiWatch.
-- 🧩 **LeetCode:** 324+ problems solved · contest rating 1667.
+- 🧩 **LeetCode:** problem solving and contests · rating 1667.
 
 ## Developer Philosophy
 
@@ -135,6 +136,7 @@ Strong engineering combines solid fundamentals with experimentation, feedback, a
 <a href="https://www.linkedin.com/in/payal-maina/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://leetcode.com/u/Payal-20-06"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
 <a href="https://github.com/Payal-20-06"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub profile" /></a>
+<a href="https://portfolio-xi-one-26.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit portfolio" /></a>
 
 <br /><br />
 
